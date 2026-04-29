@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "634143557083",
+    "project_id": "shabda-4ea46",
+    "storage_bucket": "shabda-4ea46.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:634143557083:android:40cd71121c8dee674013fe",
+        "android_client_info": {
+          "package_name": "com.indiawords.shabda"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBL-VwI3Gbsa1yrWHuu2GSG88_NZP81xH0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
